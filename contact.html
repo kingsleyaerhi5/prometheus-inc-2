@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prometheus Tech Incorporated | Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Prometheus Tech Incorporated Home">
+        <img class="brand__logo" src="images/prometheus-logo.png" alt="Prometheus Tech Incorporated logo" width="56" height="56" />
+        <div class="brand__text">
+          <span class="brand__name">Prometheus Tech</span>
+          <span class="brand__sub">Incorporated</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryMenu">
+          <span class="sr-only">Toggle navigation</span><span aria-hidden="true">Menu</span>
+        </button>
+
+        <ul id="primaryMenu" class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="generators.html">Generators</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="industries.html">Industries</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link nav__link--cta" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="contact-title">
+      <div class="container hero__inner">
+        <h1 id="contact-title" class="hero__title">Contact / Request a Quote</h1>
+        <p class="hero__lead">
+          Share your use case and constraints. We’ll respond with next steps and a checklist for project scoping.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="container">
+        <h2 id="form-title" class="section__title">Send a message</h2>
+        <p class="section__lead">
+          Required fields must be completed. Use a descriptive summary for faster routing.
+        </p>
+
+        <form class="form" action="#" method="post" aria-describedby="privacy-note">
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="projectType">Project type</label>
+            <select id="projectType" name="projectType">
+              <option value="domestic">Domestic (Home)</option>
+              <option value="commercial">Commercial / Industrial</option>
+              <option value="transport">Transport / Fleet</option>
+              <option value="custom">Custom / Miscellaneous</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Project summary</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              aria-describedby="message-help"
+              placeholder="Location, expected power needs, timeline, and constraints."
+            ></textarea>
+            <p id="message-help" class="help">
+              Tip: include footprint constraints, environment, uptime expectations, and installation timeline.
+            </p>
+          </div>
+
+          <button class="button" type="submit">Submit</button>
+
+          <p id="privacy-note" class="help">
+           /***Privacy note: Demo form (no backend). Connect to an email/API service in production.***/
+          </p>
+        </form>
+
+        <div class="section section--alt" style="padding:18px 0; margin-top:18px;">
+          <div class="container">
+            <h2 class="section__title">Other contact options</h2>
+            <ul class="list">
+              <li>Email: <a class="link" href="mailto:info@prometheustech.example">info@prometheustech.tech</a></li>
+              <li>Phone: <a class="link" href="tel:+10000000000">+1 (000) 666-5445</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__text">© <span id="year">2026</span> Prometheus Tech Incorporated. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.querySelector('.header');
+    const toggle = document.getElementById('navToggle');
+    if (toggle && header) {
+      toggle.addEventListener('click', () => {
+        const open = header.classList.toggle('nav-open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+    const year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
